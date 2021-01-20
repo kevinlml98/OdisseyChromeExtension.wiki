@@ -5,21 +5,21 @@
 * [Anexos]()
 * [Documentación Interna]()
 ### Descripción de OdysseyChromeExtension:
-* [Descripción del Proyecto]()
+* [Descripción del Proyecto](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Descripción-del-Proyecto)
 ### Planificación y administración del proyecto:
-* [Lista de Features]()
-* [Historias de Usuario]()
-* [Criticalidad]()
-* [Plan de Iteraciones]()
-* [Descomposición en Tareas]()
-* [Asignación de Tareas]()
+* [Lista de Features](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Lista-de-Features)
+* [Historias de Usuario](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Historias-de-Usuario)
+* [Criticalidad](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Criticalidad)
+* [Plan de Iteraciones](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Plan-de-Iteraciones)
+* [Descomposición en Tareas](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Descomposición-en-Tareas)
+* [Asignación de Tareas](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Asignación-de-Tareas)
 ### Diagramas Desarrolados:
-* [Diagramas de Clases]()
-* [Diagramas de Arquitectura]()
+* [Diagramas de Clases](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Diagrama-de-Clases)
+* [Diagramas de Arquitectura](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Diagrama-de-Arquitectura)
 ### Estructuras | Algoritmos desarrollados:
-* [Descripción de Estructuras de Datos Desarrollados]()
-* [Descripción de Algoritmos Desarrollados]()
+* [Descripción de Estructuras de Datos Desarrollados](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Descripción-de-Estructuras-de-Datos-Desarrollados)
+* [Descripción de Algoritmos Desarrollados](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Descripción-de-Algoritmos-Desarrollados)
 ### Problemas encontrados:
-* [Lista de Errores]()
+* [Lista de Errores](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Lista-de-Errores)
 ### Acerca de OdysseyChromeExtension:
-* [About]()
+* [About](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/About)

@@ -1,1 +1,1 @@
-Descomposición en Tareas
+![Plan de Iteraciones](https://github.com/kevinlml98/OdisseyChromeExtension/blob/main/Plan_de_Iteraciones.png)

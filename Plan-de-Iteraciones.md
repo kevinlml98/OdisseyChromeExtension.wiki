@@ -1,1 +1,1 @@
-![Plan de Iteraciones](https://github.com/kevinlml98/OdisseyChromeExtension/blob/main/Plan_de_Iteraciones.png)
+![Plan de Iteraciones](https://github.com/kevinlml98/OdisseyChromeExtension/blob/main/Image/Plan_de_Iteraciones.png)

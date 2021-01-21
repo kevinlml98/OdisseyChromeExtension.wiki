@@ -1,1 +1,5 @@
-Diagrama de Clases
+# Diagrama de Clases
+
+![Diagrama de Clases](https://github.com/kevinlml98/OdisseyChromeExtension/blob/main/Diagrama%20de%20clases.png)
+
+# Diagrama de Base de Datos

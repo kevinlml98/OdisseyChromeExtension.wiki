@@ -1,7 +1,7 @@
 # OdysseyChromeExtension
 
 ## Tabla de Contenido
-1. [Información General](#Información-General)
+1. [Informacion General](#Información-General)
 2. [Tecnologías](#Tecnologías)
 3. [Instalación](#Instalación)
 4. [Colaboración](#Colaboradores)
@@ -24,23 +24,23 @@ Para obtener la extensión, clone el repositorio
 ```
 $ git clone https://github.com/kevinlml98/Bomber/OdisseyChromeExtension.git
 ```
-* Dirijase al navegador
-* Abra la ventana de extensiones y habilite la opciones de desarrollador
-* Oprima la opción para cargar un archivo descomprimido
-* Selecciones la carpeta en donde se encuentra el archivo manifest.json
-* La extensión quedará habilitada por defecto
-
-## Uso
-***
-Para ejecutar Odyssey Chrome Extension se deben seguir los siguientes pasos:
 * Establecer la conexion con la Base de Datos de SQL, los datos de login son los siguientes:
 
   Local Host: 127.0.0.1:3306
   
   Password: 1234
+  
+* Dirijase al navegador
+* Abra la ventana de extensiones y habilite la opciones de desarrollador
+* Cargar la extension a Chrome con la opcion de "Cargar descomprimida" y cargar el "src" del cliente donde se encuentra el archivo manifest.json
+* La extensión quedará habilitada por defecto
 
-* Ejecutar el comando node .\server.js en el directorio .\api-rest\
-* Cargar la extension a Chrome con la opcion de "Cargar descomprimida" y cargar el "src" del cliente
+## Uso
+***
+Para ejecutar Odyssey Chrome Extension se deben seguir los siguientes pasos:
+
+* Ejecutar en la terminal de VSCode el comando node .\server.js en el directorio .\api-rest\
+* Para la busqueda canciones 
 
 ## Advertencias
 ***
@@ -68,7 +68,7 @@ Dirijase a https://code.visualstudio.com/ y siga los pasos que presenta el sitio
 Dirijase a https://nodejs.org/es/ y siga los pasos que muestra el sitio
 
 3. __Instalación de MySQL__
-Dirijase a https://www.mysql.com/ y siga los pasos que presenta el sitio
+Dirijase a https://www.mysql.com/ y realice los pasos que presenta el sitio
 
 | Tecnológico de Costa Rica | 2020 | Ingeniería en Computadores |
 

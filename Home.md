@@ -67,5 +67,8 @@ Dirijase a https://code.visualstudio.com/ y siga los pasos que presenta el sitio
 2. __Instalación de Nodejs__ 
 Dirijase a https://nodejs.org/es/ y siga los pasos que muestra el sitio
 
+3. __Instalación de MySQL__
+Dirijase a https://www.mysql.com/ y siga los pasos que presenta el sitio
+
 | Tecnológico de Costa Rica | 2020 | Ingeniería en Computadores |
 

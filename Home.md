@@ -11,7 +11,14 @@
 Odyssey Music Extension es una extensión de navegador web para sistemas Chromium. Sus funcionalidades principales son las de buscar música y reproducirla, además de un sistema de recomendaciones. 
 
 ### Capturas
+* Apariencia de la extension:
+
 ![Captura OCE](https://github.com/kevinlml98/OdisseyChromeExtension/blob/main/Images/Captura.jpg)
+
+* Omnibox
+
+![Ombnibox](https://github.com/kevinlml98/OdisseyChromeExtension/blob/main/Images/Omnibox.png)
+
 ## Tecnologías
 ***
 Una lista de las tecnologías usadas en el proyecto
@@ -40,7 +47,7 @@ $ git clone https://github.com/kevinlml98/Bomber/OdisseyChromeExtension.git
 Para ejecutar Odyssey Chrome Extension se deben seguir los siguientes pasos:
 
 * Ejecutar en la terminal de VSCode el comando node .\server.js en el directorio .\api-rest\
-* Para la busqueda canciones 
+* Para la busqueda canciones ingrese en la barra de busqueda del navegador @odyssey y presione TAB para autocompletar y luego busque canciones o realice busquedas por palabras clave.
 
 ## Advertencias
 ***
@@ -52,11 +59,11 @@ Los siguientes son requerimientos para que la extension funcione:
 ## Colaboradores
 ***
 Este proyecto fue realizado por:
-> Kevin Masis Leandro
+* Kevin Masis Leandro
 
-> Adrian Gomez
+* Adrian Gomez
 
-> Andrés Rojas Madrigal
+* Andrés Rojas Madrigal
 
 ## FAQs
 ***
@@ -71,4 +78,3 @@ Dirijase a https://nodejs.org/es/ y siga los pasos que muestra el sitio
 Dirijase a https://www.mysql.com/ y realice los pasos que presenta el sitio
 
 | Tecnológico de Costa Rica | 2020 | Ingeniería en Computadores |
-

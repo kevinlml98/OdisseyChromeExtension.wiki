@@ -20,6 +20,6 @@
 * [Descripción de Estructuras de Datos Desarrollados](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Descripción-de-Estructuras-de-Datos-Desarrollados)
 * [Descripción de Algoritmos Desarrollados](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Descripción-de-Algoritmos-Desarrollados)
 ### Problemas encontrados:
-* [Lista de Errores](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Lista-de-Errores)
+* [Lista de Errores](https://github.com/kevinlml98/OdisseyChromeExtension/projects/1)
 ### Acerca de OdysseyChromeExtension:
 * [About](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/About)

@@ -9,7 +9,7 @@
 ### Planificación y administración del proyecto:
 * [Lista de Features](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Lista-de-Features)
 * [Historias de Usuario](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Historias-de-Usuario)
-* [Criticalidad](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Criticalidad)
+* [Criticalidad](https://github.com/kevinlml98/OdisseyChromeExtension/projects/1)
 * [Plan de Iteraciones](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Plan-de-Iteraciones)
 * [Descomposición en Tareas](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Descomposición-en-Tareas)
 * [Asignación de Tareas](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Asignación-de-Tareas)

@@ -1,6 +1,6 @@
 ## Proyecto 3:
 ### Página de Inicio:
-* [Home]()
+* [Home](https://github.com/kevinlml98/OdisseyChromeExtension/wiki)
 ### Documentación Importante:
 * [Anexos]()
 * [Documentación Interna Cliente](https://kevinlml98.github.io/OdisseyChromeExtension/Client/global.html)

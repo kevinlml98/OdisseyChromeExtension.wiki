@@ -16,7 +16,6 @@
 * [Asignación de Tareas](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Asignación-de-Tareas)
 ### Diagramas Desarrolados:
 * [Diagramas de Clases](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Diagrama-de-Clases)
-* [Diagramas de Arquitectura](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Diagrama-de-Arquitectura)
 ### Estructuras | Algoritmos desarrollados:
 * [Descripción de Estructuras de Datos Desarrollados](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Descripción-de-Estructuras-de-Datos-Desarrollados)
 * [Descripción de Algoritmos Desarrollados](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Descripción-de-Algoritmos-Desarrollados)

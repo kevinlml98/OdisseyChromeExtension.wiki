@@ -3,8 +3,8 @@
 * [Home]()
 ### Documentación Importante:
 * [Anexos]()
-* [Documentación Interna Cliente]()
-* [Documentación Interna Servidor]()
+* [Documentación Interna Cliente](https://kevinlml98.github.io/OdisseyChromeExtension/Client/global.html)
+* [Documentación Interna Servidor](https://kevinlml98.github.io/OdisseyChromeExtension/Client/server.html)
 ### Descripción de OdysseyChromeExtension:
 * [Descripción del Proyecto](https://github.com/kevinlml98/OdisseyChromeExtension/wiki/Descripción-del-Proyecto)
 ### Planificación y administración del proyecto:
